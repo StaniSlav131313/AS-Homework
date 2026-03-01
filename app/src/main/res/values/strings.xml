@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">FillMS</string>
+    <string name="poster_film" translatable="false">Постеры предоставлены https://www.movieposters.com/</string>
+    <string name="button_menu" translatable="false">Меню</string>
+    <string name="button_selections" translatable="false">Подборки</string>
+    <string name="button_favorites" translatable="false">Избранное</string>
+    <string name="button_watch_later" translatable="false">Смотреть позже</string>
+    <string name="button_settings" translatable="false">Настройки</string>
+</resources>
